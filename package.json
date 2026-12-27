@@ -1,0 +1,46 @@
+{
+  "name": "@rkgiri/audit-log-kit",
+  "version": "0.1.0",
+  "description": "An audit trail for your app that shows if someone changed it.",
+  "keywords": [
+    "audit-log",
+    "audit-trail",
+    "compliance",
+    "security",
+    "hash-chain"
+  ],
+  "homepage": "https://rishikeshkumar.com/node-packages/audit-log-kit/",
+  "license": "MIT",
+  "author": "Rishikesh Giri (https://rishikeshkumar.com)",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./types/index.d.ts",
+  "bin": {
+    "audit-log-kit": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "types"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishikgiri/audit-log-kit.git"
+  },
+  "bugs": "https://github.com/rishikgiri/audit-log-kit/issues",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  }
+}
